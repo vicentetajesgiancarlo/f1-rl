@@ -1,10 +1,6 @@
-# 🏎️ F1 RL Race Car
+# F1 RL Race Car
 
 A reinforcement learning agent that learns to drive a race car around custom tracks, trained with PPO (Proximal Policy Optimization).
-
-![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
-![Pygame](https://img.shields.io/badge/Pygame-2.0+-green.svg)
-![SB3](https://img.shields.io/badge/Stable--Baselines3-PPO-orange.svg)
 
 ## Features
 
@@ -38,11 +34,9 @@ This opens the start menu where you can access all features.
 
 ### Training Modes
 
-| Mode | Description |
-|------|-------------|
-| **Curriculum** | Starts with solid walls (forgiving), switches to reset mode at 40% of training |
-| **Solid** | Car bounces off walls — learns track layout first |
-| **Reset** | Episode ends on wall contact — learns precise racing lines |
+ **Curriculum** | Starts with solid walls (forgiving), switches to reset mode at 40% of training |
+ **Solid** | Car bounces off walls — learns track layout first |
+ **Reset** | Episode ends on wall contact — learns precise racing lines |
 
 ## Project Structure
 
@@ -50,7 +44,7 @@ This opens the start menu where you can access all features.
 f1-rl/
 ├── menu.py            # Start menu (entry point)
 ├── editor.py          # Track editor
-├── race_car_env.py    # Gymnasium RL environment
+├── race_car_env.py    # RL environment
 ├── train.py           # PPO training script
 ├── main.py            # AI visualization
 ├── requirements.txt   # Dependencies
